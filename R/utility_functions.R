@@ -555,7 +555,7 @@ dummy_convert<-function(dataset,column_names){
 
 
 randomize_trt <- function(cov_mat=cov_mat,blocksize=blocksize,trtHR=trtHR,rand_ratio=c(1,1)){
-  new_strata<-treatment<-stratanum<-trt<-instrata_id<-block<-pat_id<-NULL
+  new_strata<-treatment<-stratanum<-trt<-instrata_id<-block<-pat_id<-id<-NULL
   
   lvl.trt <- length(trtHR)
   covmat <- cov_mat$cov_mat
@@ -716,7 +716,7 @@ randomize_trt <- function(cov_mat=cov_mat,blocksize=blocksize,trtHR=trtHR,rand_r
 
 
 randomize_trt2 <- function(cov_mat=cov_mat,blocksize=blocksize,rand_ratio=c(1,1)){
-  new_strata<-treatment<-stratanum<-trt<-instrata_id<-block<-pat_id<-NULL
+  new_strata<-treatment<-stratanum<-trt<-instrata_id<-block<-pat_id<-id<-NULL
   
   lvl.trt <- 2
   covmat <- cov_mat$cov_mat
